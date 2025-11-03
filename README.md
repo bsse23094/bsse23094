@@ -1,71 +1,58 @@
 <div align="center">
-   <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true" />
 </div>
 
-<h3 align="center">
-  Hi, I'm Ahmed Ayyan — <em>The Dark Developer</em> 🦇
+<h2 align="center">
+  Hey, I'm <strong>Ahmed Ayyan</strong>  
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+</h2>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend%20Developer;Full-Stack%20Engineer;Batman%20of%20Clean%20Code;Fighting%20Bad%20UX%20One%20Line%20At%20A%20Time;Always%20Learning%20New%20Things!&center=true&width=600&height=45&color=F75C7E&font=Fira%20Code">
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend%20Developer;Full-Stack%20Engineer;Clean%20Code%20Enthusiast;Always%20Learning%20Something%20New;Designing%20Things%20That%20Actually%20Feel%20Good&center=true&width=600&height=45&color=F75C7E&font=Fira%20Code" alt="typing" />
 </p>
 
 ---
 
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;**About Me**
+## 🧠 About Me
 
-<img align="right" width=200px height=200px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
+<img align="right" width="230" height="230" alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 
-✔ Software Engineering student at **Information Technology University (ITU)** (2023–Present)  
-✔ **Angular Frontend Developer** @ CyberSoft Solutions (2025–Present)  
-✔ Freelance **Frontend Developer** (2024–2025)  
-✔ Active member of **GDG ITU Campus**  
-✔ Organizer of **Code Rush Competition** (problem design, platform setup, troubleshooting)  
-✔ Passionate about **UI/UX, full-stack apps, and dark Gotham-inspired design**  
-✔ Fun fact: *I debug at night — just like Batman fights crime in the shadows*  
+I’m a **Software Engineering student at ITU (2023–Present)** and currently working as an **Angular Frontend Developer at CyberSoft Solutions**.  
+I’ve also freelanced for a couple of years, building full-stack apps and interfaces that actually *look good and work right*.  
+
+I care about design, code readability, and not losing my sanity during deployment.  
+When I’m not coding, I’m probably sketching out UI layouts, reworking some side project, or pretending I didn’t just break my own codebase.
+
+**Currently into:** clean design, scalable architecture, and front-end performance optimization.  
+**Goal:** build things that don’t feel like homework to use.
 
 ---
 
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;**My Utility Belt**
+## 🔧 Most Used Languages
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsse23094&layout=compact&theme=radical" alt="Top Languages" />
 
-<h3>Frontend</h3>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/w3_css/w3_css-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/angular/angular-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/getbootstrap/getbootstrap-ar21.svg"></code>
+---
 
-<h3>Backend</h3>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/expressjs/expressjs-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/php/php-ar21.svg"></code>
+## 🧰 Tech Stack
 
-<h3>Databases</h3>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg"></code>
-<code><img height="40" src="https://icon.icepanel.io/Technology/svg/PostgresSQL.svg"></code>
+### Frontend
+HTML5 • CSS3 • JavaScript • TypeScript • Angular • React • Bootstrap
 
-<h3>Deployment & Hosting</h3>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/vercel/vercel-ar21.svg"></code>
-<code><img height="40" src="https://icon.icepanel.io/Technology/png-shadow-512/Firebase.png"></code>
-<code><img height="40" src="https://icon.icepanel.io/Technology/svg/AWS.svg"></code>
+### Backend
+Node.js • Express • PHP
 
-<h3>Tools & Platforms</h3>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/github/github-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/figma/figma-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/adobe_photoshop/adobe_photoshop-ar21.svg"></code>
-<code><img height="40" src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-ar21.svg"></code>
+### Databases
+MongoDB • MySQL • PostgreSQL
+
+### Deployment & Hosting
+Vercel • Firebase • AWS
+
+### Tools & Platforms
+Git • GitHub • Figma • Photoshop • Illustrator
 
 ---
 
 ## 📊 GitHub Stats
-<img width="55%" align="right" alt="GitHub banner" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=bsse23094&show_icons=true&theme=radical" height="165" />
@@ -86,25 +73,33 @@
 ---
 
 ## 🗂 Featured Projects
-- 🌐 [Ideal Janitorial Services](https://idealjanitorialservices.org/)  
-- 🎬 [Cinetex – Movie Streaming](https://bsse23094.github.io/cinetex_/search)  
-- 🍴 [Restaurant Management System](https://bsse23094.github.io/RMS/)  
-- 🚀 [Agency Portfolio – Orionex](https://bsse23094.github.io/orionex/)  
-- 🕊 [Human Rights Organization Website](https://humanrightsitu.site/)  
+
+- 📌 **StudyBuddy** — [Live Demo](https://bsse23094.github.io/studyBuddy/home)  
+  A productivity and study planner made for students who live on caffeine and deadlines.  
+- 🌐 **Ideal Janitorial Services** — https://idealjanitorialservices.org/  
+- 🎬 **Cinetex – Movie Streaming** — https://bsse23094.github.io/cinetex_/search  
+- 🍴 **Restaurant Management System** — https://bsse23094.github.io/RMS/  
+- 🚀 **Agency Portfolio – Orionex** — https://bsse23094.github.io/orionex/  
+- 🕊 **Human Rights Organization Website** — https://humanrightsitu.site/
 
 ---
 
+## 🎯 Currently Working On
+- Improving Angular app scalability  
+- Exploring micro frontends and design systems  
+- Learning a bit of backend automation (because who likes manual fixes?)
 
 ---
 
-## 📫 Contact Me
-📧 [Email](mailto:ahmedayyan555@gmail.com) | 🔗 [LinkedIn](https://linkedin.com/in/ahmed-ayyan) | 💻 [GitHub](https://github.com/bsse23094)  
+## 📫 Contact
+📧 [Email](mailto:ahmedayyan555@gmail.com)  
+🔗 [LinkedIn](https://linkedin.com/in/ahmed-ayyan)  
+💻 [GitHub](https://github.com/bsse23094)
 
 ---
-
-![footer](https://github.com/GovindSingh9447/GovindSingh9447/blob/main/WEBP/footer.webp)
 
 <p align="center">
-  ⭐️ *From [Ahmed Ayyan](https://github.com/bsse23094) — Gotham’s Dark Developer 🦇*
+  ⭐️ *From [Ahmed Ayyan](https://github.com/bsse23094)*  
+  <br>
+  <sub>“Design like a user. Code like someone else will maintain it.”</sub>
 </p>
-
