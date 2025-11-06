@@ -13,6 +13,15 @@
 
 ---
 
+<h3 align="center">🌐 Check out my Portfolio</h3>
+<p align="center">
+  <a href="https://ahmedayyan.codes/" target="_blank">
+    <img src="https://img.shields.io/badge/🌎%20ahmedayyan.codes-%2312100E.svg?&style=for-the-badge&logo=firefox-browser&logoColor=white&color=F75C7E" alt="Portfolio Badge"/>
+  </a>
+</p>
+
+---
+
 ## 🧠 About Me
 
 <img align="right" width="230" height="230" alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
@@ -54,9 +63,8 @@ Git • GitHub • Figma • Photoshop • Illustrator
 
 ## 📊 GitHub Stats
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=bsse23094&show_icons=true&theme=radical" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bsse23094&theme=radical" height="165" />
 </p>
 
 <p align="center">
@@ -94,7 +102,8 @@ Git • GitHub • Figma • Photoshop • Illustrator
 ## 📫 Contact
 📧 [Email](mailto:ahmedayyan555@gmail.com)  
 🔗 [LinkedIn](https://linkedin.com/in/ahmed-ayyan)  
-💻 [GitHub](https://github.com/bsse23094)
+💻 [GitHub](https://github.com/bsse23094)  
+🌐 [Portfolio](https://ahmedayyan.codes/)
 
 ---
 
