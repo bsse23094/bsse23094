@@ -1,114 +1,105 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&reversal=true&section=header&text=Ahmed%20Ayyan&fontSize=80&fontAlignY=35&animation=fadeIn&fontColor=ffffff" />
 </div>
 
-<h2 align="center">
-  Hey, I'm <strong>Ahmed Ayyan</strong>  
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend%20Developer;Full-Stack%20Engineer;Clean%20Code%20Enthusiast;Always%20Learning%20Something%20New;Designing%20Things%20That%20Actually%20Feel%20Good&center=true&width=600&height=45&color=F75C7E&font=Fira%20Code" alt="typing" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineer+%40+CyberSoft;Next.js+%26+Angular+Specialist;Laravel+%26+AWS+Cloud+Architect;Building+Scalable+Web+Apps;Designing+Interfaces+That+Work&center=true&width=600&height=50&color=F75C7E&font=Fira+Code&weight=600" alt="Typing SVG" />
 </p>
 
----
-
-<h3 align="center">🌐 Check out my Portfolio</h3>
-<p align="center">
+<div align="center">
   <a href="https://ahmedayyan.codes/" target="_blank">
-    <img src="https://img.shields.io/badge/🌎%20ahmedayyan.codes-%2312100E.svg?&style=for-the-badge&logo=firefox-browser&logoColor=white&color=F75C7E" alt="Portfolio Badge"/>
+    <img src="https://img.shields.io/badge/Portfolio-F75C7E?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"/>
   </a>
-</p>
+  <a href="https://linkedin.com/in/ahmed-ayyan" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ahmedayyan555@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</div>
+
+<br/>
 
 ---
 
-## 🧠 About Me
+## ⚡ About Me
 
-<img align="right" width="230" height="230" alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
+<img align="right" width="200" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Coding GIF" />
 
-I’m a **Software Engineering student at ITU (2023–Present)** and currently working as an **Angular Frontend Developer at CyberSoft Solutions**.  
-I’ve also freelanced for a couple of years, building full-stack apps and interfaces that actually *look good and work right*.  
+I’m a **Software Engineering student at ITU** and a **Frontend Developer at CyberSoft Solutions**. I bridge the gap between heavy backend logic and pixel-perfect frontend design.
 
-I care about design, code readability, and not losing my sanity during deployment.  
-When I’m not coding, I’m probably sketching out UI layouts, reworking some side project, or pretending I didn’t just break my own codebase.
+I don't just write code; I build systems. Whether it's architecting a cloud-native solution on **AWS**, crafting a complex API in **Laravel**, or building a reactive interface with **Next.js & Angular**, I focus on scalability and user experience.
 
-**Currently into:** clean design, scalable architecture, and front-end performance optimization.  
-**Goal:** build things that don’t feel like homework to use.
+* 🔭 **Current Focus:** Advanced Scalability, AWS Serverless, and Micro-Frontends.
+* 💻 **The Stack:** Moving seamlessly between PHP/Laravel and the JS Ecosystem.
+* 🎨 **Philosophy:** "Code for the human who maintains it, design for the human who uses it."
+* 🌱 **Learning:** Currently diving deeper into **DevOps pipelines** and **System Design**.
 
----
+<br/>
 
-## 🔧 Most Used Languages
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsse23094&layout=compact&theme=radical" alt="Top Languages" />
+## 🛠 Tech Stack & Arsenal
 
----
+<div align="center">
 
-## 🧰 Tech Stack
+| Frontend Core | Backend Heavy | Cloud & DevOps |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=nextjs,react,angular,ts,tailwind,bootstrap" width="250" /> | <img src="https://skillicons.dev/icons?i=laravel,nodejs,php,mysql,postgres,mongodb" width="250" /> | <img src="https://skillicons.dev/icons?i=aws,vercel,docker,git,linux,bash" width="250" /> |
 
-### Frontend
-HTML5 • CSS3 • JavaScript • TypeScript • Angular • React • Bootstrap
+<br/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,vscode,postman" />
+<br/>
+<b>Design & Tooling</b>
 
-### Backend
-Node.js • Express • PHP
+</div>
 
-### Databases
-MongoDB • MySQL • PostgreSQL
-
-### Deployment & Hosting
-Vercel • Firebase • AWS
-
-### Tools & Platforms
-Git • GitHub • Figma • Photoshop • Illustrator
+<br/>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bsse23094&show_icons=true&theme=radical" height="165" />
-</p>
+<div align="center">
+<!-- <table>
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=bsse23094&show_icons=true&theme=radical&count_private=true" alt="Ahmed's GitHub Stats" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsse23094&layout=compact&theme=radical&langs_count=6" alt="Top Languages" /></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bsse23094&theme=radical&hide_border=true" alt="Contribution Graph"/>
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bsse23094&theme=radical&hide_border=true" alt="GitHub Streak" />
 
----
+<br/>
+<br/> -->
 
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bsse23094&theme=darkhub&no-frame=true&margin-w=15" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bsse23094&theme=radical&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
+</div>
+
+<br/>
 
 ---
 
 ## 🗂 Featured Projects
 
-- 📌 **StudyBuddy** — [Live Demo](https://bsse23094.github.io/studyBuddy/home)  
-  A productivity and study planner made for students who live on caffeine and deadlines.  
-- 🌐 **Ideal Janitorial Services** — https://idealjanitorialservices.org/  
-- 🎬 **Cinetex – Movie Streaming** — https://bsse23094.github.io/cinetex_/search  
-- 🍴 **Restaurant Management System** — https://bsse23094.github.io/RMS/  
-- 🚀 **Agency Portfolio – Orionex** — https://bsse23094.github.io/orionex/  
-- 🕊 **Human Rights Organization Website** — https://humanrightsitu.site/
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **StudyBuddy** | ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white) | A productivity planner for students living on caffeine and deadlines. |
+| **Orionex** | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white) | High-performance agency portfolio with modern UI/UX. |
+| **Cinetex** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) | Movie streaming interface focusing on search algorithms and UI. |
+| **RMS** | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) | Full-scale Restaurant Management System for inventory & orders. |
+| **Janitorial Org** | ![HTML/JS](https://img.shields.io/badge/-HTML%2FJS-E34F26?style=flat&logo=html5&logoColor=white) | Corporate website for Ideal Janitorial Services. |
 
 ---
 
-## 🎯 Currently Working On
-- Improving Angular app scalability  
-- Exploring micro frontends and design systems  
-- Learning a bit of backend automation (because who likes manual fixes?)
-
----
-
-## 📫 Contact
-📧 [Email](mailto:ahmedayyan555@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/ahmed-ayyan)  
-💻 [GitHub](https://github.com/bsse23094)  
-🌐 [Portfolio](https://ahmedayyan.codes/)
-
----
-
-<p align="center">
-  ⭐️ *From [Ahmed Ayyan](https://github.com/bsse23094)*  
-  <br>
-  <sub>“Design like a user. Code like someone else will maintain it.”</sub>
-</p>
+<div align="center">
+  <br/>
+  <h3>🤝 Let's Connect</h3>
+  <a href="https://linkedin.com/in/ahmed-ayyan">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://ahmedayyan.codes/">
+    <img src="https://img.shields.io/badge/Website-Visit-F75C7E?style=for-the-badge&logo=firefox-browser" alt="Website"/>
+  </a>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=60&color=gradient&reversal=false&section=footer" width="100%" />
+</div>
