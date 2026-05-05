@@ -2,9 +2,8 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&reversal=true&section=header&text=Ahmed%20Ayyan&fontSize=80&fontAlignY=35&animation=fadeIn&fontColor=ffffff" />
 </div>
 
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineer+%40+CyberSoft;Next.js+%26+Angular+Specialist;Laravel+%26+AWS+Cloud+Architect;Building+Scalable+Web+Apps;Designing+Interfaces+That+Work&center=true&width=600&height=50&color=F75C7E&font=Fira+Code&weight=600" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineering+Student+%40+ITU;AI+Systems+%26+Full-Stack;Next.js+%26+Angular+Specialist;Building+Multi-Agent+Pipelines;Local+LLMs+%26+Production+UIs&center=true&width=600&height=50&color=F75C7E&font=Fira+Code&weight=600" alt="Typing SVG" />
 </p>
 
 <div align="center">
@@ -27,14 +26,14 @@
 
 <img align="right" width="200" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Coding GIF" />
 
-I’m a **Software Engineering student at ITU** and a **Frontend Developer at CyberSoft Solutions**. I bridge the gap between heavy backend logic and pixel-perfect frontend design.
+I’m a **B.Sc. Software Engineering student at Information Technology University, Lahore** and a former **Front-End Developer Intern at CyberSoft Solutions**. I bridge the gap between heavy backend AI logic and pixel-perfect frontend design.
 
-I don't just write code; I build systems. Whether it's architecting a cloud-native solution on **AWS**, crafting a complex API in **Laravel**, or building a reactive interface with **Next.js & Angular**, I focus on scalability and user experience.
+I don't just write code; I build systems. Whether it's architecting a 5,000+ user enterprise platform with **Next.js and Supabase**, building fully local multimodal AI assistants with **Python, Ollama, and YOLOv8**, or shipping production banking UIs in **Angular 17**, I focus on scalability and intelligent architectures.
 
-* 🔭 **Current Focus:** Advanced Scalability, AWS Serverless, and Micro-Frontends.
-* 💻 **The Stack:** Moving seamlessly between PHP/Laravel and the JS Ecosystem.
+* 🔭 **Current Focus:** AI Systems, Multi-Agent Fraud Detection Pipelines (LangGraph), and Production-Grade Full-Stack Apps.
+* 💻 **The Stack:** Moving seamlessly between the JS/TS Ecosystem (Next.js/Angular) and Python-based AI frameworks.
 * 🎨 **Philosophy:** "Code for the human who maintains it, design for the human who uses it."
-* 🌱 **Learning:** Currently diving deeper into **DevOps pipelines** and **System Design**.
+* 🏆 **Recent Win:** Placed 5th out of 200+ teams at the HEC Generative AI National Hackathon 2025.
 
 <br/>
 
@@ -42,12 +41,12 @@ I don't just write code; I build systems. Whether it's architecting a cloud-nati
 
 <div align="center">
 
-| Frontend Core | Backend Heavy | Cloud & DevOps |
+| Frontend Core | Backend Heavy | DevOps & Tooling |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=nextjs,react,angular,ts,tailwind,bootstrap" width="250" /> | <img src="https://skillicons.dev/icons?i=laravel,nodejs,php,mysql,postgres,mongodb" width="250" /> | <img src="https://skillicons.dev/icons?i=aws,vercel,docker,git,linux,bash" width="250" /> |
+| <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,angular,tailwind" width="250" /> | <img src="https://skillicons.dev/icons?i=py,nodejs,express,postgres,supabase,sqlite" width="250" /> | <img src="https://skillicons.dev/icons?i=git,github,vercel,docker,vscode,figma" width="250" /> |
 
 <br/>
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=figma,vscode,git,github" />
 <br/>
 <b>Design & Tooling</b>
 
@@ -60,18 +59,6 @@ I don't just write code; I build systems. Whether it's architecting a cloud-nati
 ## 📊 GitHub Analytics
 
 <div align="center">
-<!-- <table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=bsse23094&show_icons=true&theme=radical&count_private=true" alt="Ahmed's GitHub Stats" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsse23094&layout=compact&theme=radical&langs_count=6" alt="Top Languages" /></td>
-  </tr>
-</table>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bsse23094&theme=radical&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-<br/> -->
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=bsse23094&theme=radical&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
 </div>
 
@@ -83,11 +70,11 @@ I don't just write code; I build systems. Whether it's architecting a cloud-nati
 
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
-| **StudyBuddy** | ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white) | A productivity planner for students living on caffeine and deadlines. |
-| **Orionex** | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white) | High-performance agency portfolio with modern UI/UX. |
-| **Cinetex** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) | Movie streaming interface focusing on search algorithms and UI. |
-| **RMS** | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) | Full-scale Restaurant Management System for inventory & orders. |
-| **Janitorial Org** | ![HTML/JS](https://img.shields.io/badge/-HTML%2FJS-E34F26?style=flat&logo=html5&logoColor=white) | Corporate website for Ideal Janitorial Services. |
+| **SentinelAI** | ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) | AI-powered VS Code analysis extension running 3 parallel LLM agents. |
+| **J.A.R.V.I.S.** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | Fully local multimodal AI assistant with real-time object detection and voice. |
+| **Reply Mirror** | ![LangGraph](https://img.shields.io/badge/-LangGraph-00D4FF?style=flat) | Credit-aware 7-agent fraud detection pipeline routing LLM calls dynamically. |
+| **MediSense AI** | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white) | Clinical decision support assistant with a RAG pipeline for diagnosis suggestions. |
+| **University CMS** | ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) | Enterprise platform for 5,000+ users featuring 4-role RBAC and real-time updates. |
 
 ---
 
