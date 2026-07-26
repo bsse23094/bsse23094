@@ -3,14 +3,14 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineering+Student+%40+ITU;AI+Systems+%26+Full-Stack;Next.js+%26+Angular+Specialist;Building+Multi-Agent+Pipelines;Local+LLMs+%26+Production+UIs&center=true&width=600&height=50&color=F75C7E&font=Fira+Code&weight=600" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=AIU+Engineer+%40+Systems+Limited;Software+Engineer+%7C+AI%2FML+Systems;Full-Stack+%26+Backend+Engineering;Production-Grade+AI+Pipelines;Agentic+AI+%26+Local+LLMs&center=true&width=650&height=50&color=F75C7E&font=Fira+Code&weight=600" alt="Typing SVG" />
 </p>
 
 <div align="center">
-  <a href="https://ahmedayyan.codes/" target="_blank">
+  <a href="https://ahmedayyan.codes/">
     <img src="https://img.shields.io/badge/Portfolio-F75C7E?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://linkedin.com/in/ahmed-ayyan" target="_blank">
+  <a href="https://linkedin.com/in/ahmed-ayyan">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:ahmedayyan555@gmail.com">
@@ -22,33 +22,24 @@
 
 ---
 
-## ⚡ About Me
+## About Me
 
-<img align="right" width="200" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Coding GIF" />
+<img align="right" width="190" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Coding GIF" />
 
-I’m a **B.Sc. Software Engineering student at Information Technology University, Lahore** and a former **Front-End Developer Intern at CyberSoft Solutions**. I bridge the gap between heavy backend AI logic and pixel-perfect frontend design.
+I'm a **Software Engineering student at Information Technology University, Lahore** and currently an **AI Engineering Intern at Systems Limited**, working across **AI/ML systems, backend engineering, and full-stack development**.
 
-I don't just write code; I build systems. Whether it's architecting a 5,000+ user enterprise platform with **Next.js and Supabase**, building fully local multimodal AI assistants with **Python, Ollama, and YOLOv8**, or shipping production banking UIs in **Angular 17**, I focus on scalability and intelligent architectures.
+My main interest is building software that survives the transition from **"it works on my machine"** to an actual production system.
 
-* 🔭 **Current Focus:** AI Systems, Multi-Agent Fraud Detection Pipelines (LangGraph), and Production-Grade Full-Stack Apps.
-* 💻 **The Stack:** Moving seamlessly between the JS/TS Ecosystem (Next.js/Angular) and Python-based AI frameworks.
-* 🎨 **Philosophy:** "Code for the human who maintains it, design for the human who uses it."
-* 🏆 **Recent Win:** Placed 5th out of 200+ teams at the HEC Generative AI National Hackathon 2025.
+I work with technologies ranging from **Next.js, Angular, TypeScript, Node.js, PostgreSQL, Supabase, Docker, and ASP.NET** to **XGBoost, LangGraph, PyTorch, local LLMs, RAG systems, and computer vision**.
 
-<br/>
+I'm especially interested in the engineering around AI: **data pipelines, evaluation, inference, APIs, orchestration, observability, reliability, and deployment**.
 
-## 🛠 Tech Stack & Arsenal
+<div>
 
-<div align="center">
-
-| Frontend Core | Backend Heavy | DevOps & Tooling |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,angular,tailwind" width="250" /> | <img src="https://skillicons.dev/icons?i=py,nodejs,express,postgres,supabase,sqlite" width="250" /> | <img src="https://skillicons.dev/icons?i=git,github,vercel,docker,vscode,figma" width="250" /> |
-
-<br/>
-<img src="https://skillicons.dev/icons?i=figma,vscode,git,github" />
-<br/>
-<b>Design & Tooling</b>
+<img src="https://img.shields.io/badge/Focus-AI%2FML%20Engineering-F75C7E?style=flat-square" />
+<img src="https://img.shields.io/badge/Backend-Production%20Systems-3776AB?style=flat-square" />
+<img src="https://img.shields.io/badge/AI-Agentic%20Systems-00D4FF?style=flat-square" />
+<img src="https://img.shields.io/badge/Cloud-Docker%20%7C%20AWS%20%7C%20GCP-FF9900?style=flat-square" />
 
 </div>
 
@@ -56,37 +47,291 @@ I don't just write code; I build systems. Whether it's architecting a 5,000+ use
 
 ---
 
-## 📊 GitHub Analytics
+## Engineering Stack
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bsse23094&theme=radical&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,c,cpp,cs" />
+
+<br/><br/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,html,css,tailwind" />
+
+<br/><br/>
+
+### Backend & Data
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,postgres,mysql,sqlite,supabase" />
+
+<br/><br/>
+
+### AI / ML
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/XGBoost-ML-orange?style=flat-square" />
+<img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-Agentic%20AI-00D4FF?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-Retrieval%20Systems-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Ollama-Local%20LLMs-black?style=flat-square" />
+<img src="https://img.shields.io/badge/Polars-Data%20Engineering-CD792C?style=flat-square" />
+<img src="https://img.shields.io/badge/Optuna-HPO-blue?style=flat-square" />
+
+<br/><br/>
+
+### Infrastructure & Tooling
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,aws,gcp,vscode,figma" />
+
 </div>
 
 <br/>
 
 ---
 
-## 🗂 Featured Projects
+## Featured Engineering Projects
 
-| Project | Tech Stack | Description |
-| :--- | :--- | :--- |
-| **SentinelAI** | ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) | AI-powered VS Code analysis extension running 3 parallel LLM agents. |
-| **J.A.R.V.I.S.** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | Fully local multimodal AI assistant with real-time object detection and voice. |
-| **Reply Mirror** | ![LangGraph](https://img.shields.io/badge/-LangGraph-00D4FF?style=flat) | Credit-aware 7-agent fraud detection pipeline routing LLM calls dynamically. |
-| **MediSense AI** | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white) | Clinical decision support assistant with a RAG pipeline for diagnosis suggestions. |
-| **University CMS** | ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) | Enterprise platform for 5,000+ users featuring 4-role RBAC and real-time updates. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Aegis Security OS
+
+A production-oriented **workforce security and guard operations platform** designed around reliability, security, and real-world telemetry.
+
+**Highlights**
+
+* Role-based security architecture
+* Device approval and authenticated mobile clients
+* Attendance and geofencing
+* SOS workflows
+* Real-time guard telemetry
+* PostGIS geospatial processing
+* Event-time hysteresis
+* Transactional outbox architecture
+* SQS-backed durable event delivery
+
+**Stack**
+
+`TypeScript` `Supabase` `PostgreSQL` `PostGIS` `Redis` `SQS` `Flutter` `Docker`
+
+</td>
+
+<td width="50%" valign="top">
+
+### UFC Fight Predictor
+
+A production-style ML platform for **leakage-safe UFC fight prediction** using historical fighter and bout data.
+
+**Highlights**
+
+* 9K+ canonical historical bouts
+* Temporal feature engineering
+* Strict pre-fight data cutoffs
+* Fighter history reconstruction
+* Opponent-adjusted performance features
+* Rolling temporal validation
+* XGBoost modeling
+* Optuna hyperparameter optimization
+* Deterministic data provenance
+
+**Stack**
+
+`Python` `Polars` `XGBoost` `Optuna` `FastAPI` `scikit-learn`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### SentinelAI
+
+An AI-powered **VS Code code analysis extension** using multiple specialized agents to inspect software projects.
+
+**Highlights**
+
+* Parallel LLM analysis agents
+* Repository-aware code understanding
+* Semantic retrieval
+* Local source-code indexing
+* AI-generated engineering insights
+
+**Stack**
+
+`TypeScript` `Python` `FastAPI` `LangGraph` `ChromaDB` `Tree-sitter`
+
+</td>
+
+<td width="50%" valign="top">
+
+### J.A.R.V.I.S.
+
+A fully local multimodal AI assistant combining **voice interaction, local language models, and real-time computer vision**.
+
+**Highlights**
+
+* Local LLM inference
+* Real-time object detection
+* Voice interaction
+* Multimodal processing
+* Privacy-focused local execution
+
+**Stack**
+
+`Python` `Ollama` `YOLOv8` `OpenCV` `Local LLMs`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Reply Mirror
+
+A multi-agent AI system for **fraud analysis and intelligent LLM routing**.
+
+**Highlights**
+
+* 7 specialized agents
+* Dynamic routing
+* Credit-aware LLM usage
+* Fraud-analysis workflows
+* Agent orchestration
+
+**Stack**
+
+`Python` `LangGraph` `LLMs` `Multi-Agent Systems`
+
+</td>
+
+<td width="50%" valign="top">
+
+### MediSense AI
+
+A clinical decision-support assistant combining **retrieval-augmented generation with structured knowledge retrieval**.
+
+**Highlights**
+
+* RAG-based retrieval pipeline
+* Context-aware AI responses
+* Structured knowledge integration
+* Full-stack application architecture
+
+**Stack**
+
+`Next.js` `Python` `RAG` `LLMs`
+
+</td>
+</tr>
+</table>
+
+---
+
+## What I Like Building
+
+```text
+Data
+  ↓
+Feature / Retrieval Pipeline
+  ↓
+AI / ML Model
+  ↓
+Backend Services
+  ↓
+Queues + Infrastructure
+  ↓
+Production Application
+  ↓
+Observability + Evaluation
+```
+
+My favorite projects sit at the intersection of **software engineering and machine learning**, where model quality is only one part of the problem.
+
+I'm especially interested in:
+
+* Production AI / ML systems
+* Backend architecture
+* Agentic AI systems
+* Applied machine learning
+* Distributed workflows
+* RAG and retrieval systems
+* Developer tooling
+* High-performance full-stack applications
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bsse23094&theme=radical&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bsse23094&theme=radical" height="180" alt="GitHub Stats"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bsse23094&theme=radical" height="180" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bsse23094&theme=radical" width="100%" alt="GitHub Profile Details"/>
+
+</div>
+
+---
+
+## Currently Exploring
+
+```text
+Production AI Systems
+├── ML pipelines & evaluation
+├── Agentic architectures
+├── RAG & retrieval
+├── Local LLM inference
+└── Model deployment
+
+Backend Engineering
+├── Distributed systems
+├── Event-driven architecture
+├── API design
+├── PostgreSQL & Redis
+└── Observability
+
+Cloud & Infrastructure
+├── Docker
+├── AWS
+├── GCP
+├── Linux
+└── CI/CD
+```
 
 ---
 
 <div align="center">
-  <br/>
-  <h3>🤝 Let's Connect</h3>
-  <a href="https://linkedin.com/in/ahmed-ayyan">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://ahmedayyan.codes/">
-    <img src="https://img.shields.io/badge/Website-Visit-F75C7E?style=for-the-badge&logo=firefox-browser" alt="Website"/>
-  </a>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=60&color=gradient&reversal=false&section=footer" width="100%" />
+
+## Let's Connect
+
+Interested in **software engineering, AI systems, ML engineering, backend systems, research, and ambitious technical projects**.
+
+<br/>
+
+<a href="https://linkedin.com/in/ahmed-ayyan">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://ahmedayyan.codes/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-F75C7E?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=60&color=gradient&reversal=false&section=footer" width="100%" />
+
 </div>
