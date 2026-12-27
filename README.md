@@ -14,19 +14,42 @@ I build testable AI systems and backend APIs, with a focus on agent workflows, r
 
 ## Engineering at a glance
 
-![Public GitHub statistics as of December 27, 2026: 44 public repositories, 43 own public non-fork repositories and 8 stars on those repositories. Primary language counts: TypeScript 13, Python 10, HTML 9, JavaScript 4, other or unspecified 7.](assets/github-snapshot.svg)
+![Public GitHub statistics as of December 27, 2026: 44 public repositories, 43 own public non-fork repositories, 8 stars on those repositories, and 232 contributions in the last year as displayed on the public profile. Primary language counts: TypeScript 13, Python 10, HTML 9, JavaScript 4, other or unspecified 7.](assets/github-snapshot.svg)
 
 *Public GitHub snapshot, not a live counter.*
 
-## Featured projects
+## Selected engineering work
 
-| Project | What it demonstrates |
-|:--|:--|
-| **[Switchpoint](https://github.com/bsse23094/reply-mirror-fraud-detection)** · Applied AI | Evidence-gated fraud triage and local decision receipts. **52 vs. 88** scripted interpretation calls with identical actions on a **120-case synthetic replay**. [Reproduce the benchmark](https://github.com/bsse23094/reply-mirror-fraud-detection#frozen-replay). |
-| **[CI/CD Build Failure Predictor](https://github.com/bsse23094/cicd-predictor)** · ML & API engineering | **20,000** parsed Travis CI logs, XGBoost, FastAPI, SHAP and Docker deployment. Historical completed-build classification; pre-build prediction performance is not yet independently qualified. |
-| **[SentinelAI](https://github.com/bsse23094/SentinelAI)** · Developer tooling | VS Code extension with specialized code analysis agents, diagnostics, caching and suggested fixes. |
-| **[University CMS](https://github.com/bsse23094/uni-cms)** · Full stack | Next.js, TypeScript, Supabase, PostgreSQL, RBAC and row-level security for enrollment and grading. [QA evidence](https://github.com/bsse23094/uni-cms/blob/main/QA_REPORT.md). |
-| **[UFC Predictor](https://github.com/bsse23094/ufc-predictor)** · ML systems | Audit-first pre-fight probability estimates, chronological validation, explicit provenance and documented limitations. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bsse23094/reply-mirror-fraud-detection"><img src="assets/project-switchpoint.svg" alt="Switchpoint evidence-gated AI: 52 versus 88 scripted interpretation calls" width="440"></a>
+<br><b><a href="https://github.com/bsse23094/reply-mirror-fraud-detection">Switchpoint</a></b> · Evidence-based fraud triage. Identical actions to the ungated policy across a 120-case synthetic replay.
+<br><a href="https://github.com/bsse23094/reply-mirror-fraud-detection#frozen-replay">Reproduce the benchmark ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bsse23094/cicd-predictor"><img src="assets/project-cicd.svg" alt="CI/CD build failure analysis using 20,000 parsed Travis CI logs" width="440"></a>
+<br><b><a href="https://github.com/bsse23094/cicd-predictor">CI/CD Build Failure Predictor</a></b> · XGBoost, FastAPI, SHAP and Docker deployment. Historical completed-build classification; pre-build prediction is not yet independently qualified.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bsse23094/SentinelAI"><img src="assets/project-sentinel.svg" alt="SentinelAI code analysis and diagnostics illustration" width="440"></a>
+<br><b><a href="https://github.com/bsse23094/SentinelAI">SentinelAI</a></b> · Specialized analysis agents, inline diagnostics, caching and suggested fixes in VS Code.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bsse23094/uni-cms"><img src="assets/project-cms.svg" alt="University CMS role-based access control and database architecture" width="440"></a>
+<br><b><a href="https://github.com/bsse23094/uni-cms">University CMS</a></b> · Role-based enrollment, grading, row-level security and documented testing.
+<br><a href="https://github.com/bsse23094/uni-cms/blob/main/QA_REPORT.md">QA evidence ↗</a>
+</td>
+</tr>
+</table>
+
+**More work:** [UFC Predictor](https://github.com/bsse23094/ufc-predictor) · Audit-first ML, chronological validation and documented limitations. &nbsp;|&nbsp; [All repositories ↗](https://github.com/bsse23094?tab=repositories)
+
+### Open-source contribution
+
+[TokenJam · PR #799](https://github.com/Metabuilder-Labs/tokenjam/pull/799) — Mistral 5 pricing-table support. Draft contribution; 6,108 local non-E2E tests passed. Upstream CI and review pending.
 
 ## Experience
 
