@@ -14,7 +14,7 @@ I build testable AI systems and backend APIs, with a focus on agent workflows, r
 
 ## Engineering at a glance
 
-![Public GitHub statistics as of December 27, 2026: 44 public repositories, 43 own public non-fork repositories, 8 stars on those repositories, and 232 contributions in the last year as displayed on the public profile. Primary language counts: TypeScript 13, Python 10, HTML 9, JavaScript 4, other or unspecified 7.](assets/github-snapshot.svg)
+![Public GitHub statistics as of December 27, 2026: 44 public repositories, 43 own public non-fork repositories, 8 stars on those repositories, and 232 contributions in the last year as displayed on the public profile. Primary language counts: TypeScript 13, Python 10, HTML 9, JavaScript 4, other or unspecified 7.](assets/github-snapshot-20261227.svg)
 
 *Public GitHub snapshot, not a live counter.*
 
