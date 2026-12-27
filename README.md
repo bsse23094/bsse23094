@@ -1,34 +1,47 @@
-# Ahmed Ayyan Mukhtar
+![Ahmed Ayyan Mukhtar — applied AI and backend engineering](assets/engineering-banner.svg)
 
-**AI Engineering Intern @ NETSOL | Ex-Systems Limited | Applied AI & Backend Engineering | ITU '27**
+<p align="center">
+  <b>AI Engineering Intern @ NETSOL</b> &nbsp; · &nbsp; <b>Ex-Systems Limited</b> &nbsp; · &nbsp; <b>ITU '27</b>
+</p>
 
-[Portfolio](https://ahmedayyan.tech/) · [LinkedIn](https://www.linkedin.com/in/ahmed-ayyan-8b25b72b0/) · [Email](mailto:ahmedayyan555@gmail.com)
+<p align="center">
+  <a href="https://ahmedayyan.tech/"><b>Portfolio ↗</b></a> &nbsp; | &nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-ayyan-8b25b72b0/"><b>LinkedIn ↗</b></a> &nbsp; | &nbsp;
+  <a href="mailto:ahmedayyan555@gmail.com"><b>Email ↗</b></a>
+</p>
 
-I build AI systems that are designed to be tested, measured and maintained: agent workflows, backend APIs, retrieval, model evaluation and resource-efficient inference.
+I build testable AI systems and backend APIs, with a focus on agent workflows, retrieval, evaluation, and resource-efficient inference.
+
+## Engineering at a glance
+
+![Public GitHub statistics as of December 27, 2026: 44 public repositories, 43 own public non-fork repositories and 8 stars on those repositories. Primary language counts: TypeScript 13, Python 10, HTML 9, JavaScript 4, other or unspecified 7.](assets/github-snapshot.svg)
+
+*Public GitHub snapshot, not a live counter.*
+
+## Featured projects
+
+| Project | What it demonstrates |
+|:--|:--|
+| **[Switchpoint](https://github.com/bsse23094/reply-mirror-fraud-detection)** · Applied AI | Evidence-gated fraud triage and local decision receipts. **52 vs. 88** scripted interpretation calls with identical actions on a **120-case synthetic replay**. [Reproduce the benchmark](https://github.com/bsse23094/reply-mirror-fraud-detection#frozen-replay). |
+| **[CI/CD Build Failure Predictor](https://github.com/bsse23094/cicd-predictor)** · ML & API engineering | **20,000** parsed Travis CI logs, XGBoost, FastAPI, SHAP and Docker deployment. Historical completed-build classification; pre-build prediction performance is not yet independently qualified. |
+| **[SentinelAI](https://github.com/bsse23094/SentinelAI)** · Developer tooling | VS Code extension with specialized code analysis agents, diagnostics, caching and suggested fixes. |
+| **[University CMS](https://github.com/bsse23094/uni-cms)** · Full stack | Next.js, TypeScript, Supabase, PostgreSQL, RBAC and row-level security for enrollment and grading. [QA evidence](https://github.com/bsse23094/uni-cms/blob/main/QA_REPORT.md). |
+| **[UFC Predictor](https://github.com/bsse23094/ufc-predictor)** · ML systems | Audit-first pre-fight probability estimates, chronological validation, explicit provenance and documented limitations. |
 
 ## Experience
 
 - **NETSOL Technologies** — AI Engineering Intern.
-- **Systems Limited** — worked on ASP.NET Core backend APIs for an Agentic Commerce Platform, including request routing, validation, state handling and API testing.
+- **Systems Limited** — ASP.NET Core backend APIs for an Agentic Commerce Platform, including request routing, validation, state handling and API testing.
 - **CyberSoft Solutions** — AI and frontend engineering internship, integrating agent workflows into applications.
 
-## Selected engineering projects
+## Technical toolkit
 
-| Project | Engineering evidence |
-| --- | --- |
-| [Switchpoint](https://github.com/bsse23094/reply-mirror-fraud-detection) | Evidence-gated fraud triage with reproducible decision receipts. **52 vs. 88** scripted interpretation calls on a **120-case synthetic replay**, with identical recommended actions to the ungated policy. |
-| [CI/CD Build Failure Predictor](https://github.com/bsse23094/cicd-predictor) | ML pipeline trained on **20,000 parsed Travis CI logs**, including XGBoost, model evaluation, FastAPI prediction endpoints and SHAP explanations. |
-| [SentinelAI](https://github.com/bsse23094/SentinelAI) | VS Code extension with specialized code analysis agents, inline diagnostics, caching and suggested fixes. |
-| [University CMS](https://github.com/bsse23094/uni-cms) | Next.js and Supabase application with role-based access, row-level security, enrollment and grading workflows. [QA evidence](https://github.com/bsse23094/uni-cms/blob/main/QA_REPORT.md). |
-| [UFC Predictor](https://github.com/bsse23094/ufc-predictor) | Audit-first ML platform for pre-fight winner probabilities, chronological validation, explicit provenance and documented limitations. |
-
-## Technical focus
-
-- **Applied AI:** agent orchestration, tool calling, RAG, evaluation, XGBoost, SHAP, local inference
-- **Backend:** Python, FastAPI, C#, ASP.NET Core, REST APIs, Node.js, PostgreSQL
-- **Frontend:** TypeScript, React, Next.js, Angular
-- **Engineering:** API testing, Git, Docker, AWS, debugging and reproducible experiments
+| Applied AI | Backend & data | Frontend & infrastructure |
+|:--|:--|:--|
+| `Agents` · `RAG` · `Tool calling` | `Python` · `FastAPI` · `C#` | `TypeScript` · `React` · `Next.js` |
+| `Evaluation` · `XGBoost` · `SHAP` | `ASP.NET Core` · `REST APIs` | `Angular` · `Docker` · `AWS` |
+| `Local inference` | `Node.js` · `PostgreSQL` | `Git` · `API testing` |
 
 Currently exploring local AI runtimes, model evaluation and resource-efficient developer tooling. Open to applied AI, backend engineering and technical QA opportunities.
 
-*Think only about your art.*
+<p align="center"><i>Think only about your art.</i></p>
